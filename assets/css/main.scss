@@ -107,3 +107,144 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Personal publication list */
+.publication-year {
+    margin-top: 2.2rem;
+    margin-bottom: .75rem;
+    color: #00369f;
+}
+
+.publication-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.publication-item {
+    position: relative;
+    margin: 0;
+    padding: 1.1rem 0 1.1rem 5.8rem;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.publication-venue {
+    position: absolute;
+    top: 1.15rem;
+    left: 0;
+    min-width: 4.5rem;
+    padding: .2rem .45rem;
+    color: #fff;
+    background: #00369f;
+    font-size: .78rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.publication-title {
+    display: block;
+    margin-bottom: .25rem;
+    color: #222;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.publication-authors,
+.publication-details {
+    margin: 0;
+    font-size: .9rem;
+    line-height: 1.5;
+}
+
+.publication-authors strong {
+    display: inline-block;
+    padding-bottom: .05rem;
+    border-bottom: 2px solid #00369f;
+}
+
+.publication-details {
+    color: #666;
+    font-style: italic;
+}
+
+.academic-service-list {
+    margin: .35rem 0 1.7rem;
+    padding: 0;
+    list-style: none;
+}
+
+.academic-service-list li {
+    position: relative;
+    margin: 0;
+    padding: .7rem 0 .7rem 1.1rem;
+}
+
+.academic-service-list li::before {
+    position: absolute;
+    top: 1.15rem;
+    left: 0;
+    width: .42rem;
+    height: .42rem;
+    background: #00369f;
+    content: "";
+}
+
+.projects-intro {
+    margin: -.4rem 0 2rem;
+    color: #666;
+    font-size: 1.05rem;
+}
+
+.project-list {
+    margin: .4rem 0 2.5rem;
+}
+
+.project-item {
+    position: relative;
+    padding: 1.25rem 0 1.25rem 6.8rem;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.project-type {
+    position: absolute;
+    top: 1.3rem;
+    left: 0;
+    display: inline-block;
+    width: 5.9rem;
+    padding: .22rem .45rem;
+    color: #fff;
+    background: #00369f;
+    font-size: .74rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.project-title {
+    margin: 0 0 .3rem;
+    color: #222;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.project-meta {
+    margin: 0;
+    color: #666;
+    font-size: .9rem;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .publication-item {
+        padding-left: 0;
+        padding-top: 3.3rem;
+    }
+
+    .project-item {
+        padding-left: 0;
+        padding-top: 4rem;
+    }
+}

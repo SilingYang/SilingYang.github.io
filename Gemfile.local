@@ -1,0 +1,11 @@
+source "https://rubygems.org"
+
+# Lightweight local preview bundle for macOS's bundled Ruby 2.6.
+# The deployment Gemfile remains unchanged and continues to use github-pages.
+gem "jekyll", "3.9.0"
+gem "jekyll-paginate", "1.1.0"
+gem "jekyll-sitemap", "1.4.0"
+gem "jekyll-gist", "1.5.0"
+gem "jekyll-feed", "0.15.1"
+gem "jekyll-redirect-from", "0.16.0"
+gem "kramdown-parser-gfm", "1.1.0"
