@@ -15,7 +15,7 @@ Siling Yang is currently an assistant professor at the School of Software, Zheji
 
 She has published papers in top conferences and journals, including FAST, HPCA, EuroSys, NeurIPS, ACL, ICS, ICPP, Euro-Par, TC, TPDS, and TOS. She received several awards, including the First Prize in the Open Track of the Huawei Storage Competition Grand Final (2025) and Third Prize in the Challenge Track of the Huawei Storage Competition Grand Final (2025).
 
-I’m looking for self-motivated Master’s and intern students. Please contact me at [slingzjunet@zju.edu.cn](mailto:slingzjunet@zju.edu.cn) with your CV.
+She is looking for self-motivated Master’s and intern students. Please contact her at [slingzjunet@zju.edu.cn](mailto:slingzjunet@zju.edu.cn) with your CV.
 
 <span class='anchor' id='research'></span>
 
