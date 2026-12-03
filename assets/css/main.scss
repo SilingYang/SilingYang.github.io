@@ -206,6 +206,10 @@ h1:before, .anchor:before {
     border-bottom: 1px solid #e8e8e8;
 }
 
+.project-item--wide-label {
+    padding-left: 8.65rem;
+}
+
 .project-type {
     position: absolute;
     top: 1.3rem;
@@ -219,6 +223,10 @@ h1:before, .anchor:before {
     font-weight: 700;
     line-height: 1.25;
     text-align: center;
+}
+
+.project-type--wide {
+    width: 7.75rem;
 }
 
 .project-title {
