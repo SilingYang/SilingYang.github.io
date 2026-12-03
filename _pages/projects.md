@@ -12,6 +12,11 @@ author_profile: true
 
 <div class="project-list">
   <article class="project-item">
+    <span class="project-type">Ningbo Natural Science Foundation</span>
+    <h3 class="project-title">Co-Optimization of Expert Memory Access and GPU Memory for Multimodal MoE Speculative Inference</h3>
+    <p class="project-meta">Principal Investigator &nbsp;|&nbsp; Jan. 2027–Dec. 2028</p>
+  </article>
+  <article class="project-item">
     <span class="project-type">National Key R&amp;D Program</span>
     <h3 class="project-title">Resource Management and Efficient Training Methods for Large-Scale Intelligent Computing Clusters</h3>
     <p class="project-meta">National Key Research and Development Program Subproject &nbsp;|&nbsp; Principal Investigator &nbsp;|&nbsp; Jun. 2026–Sep. 2029</p>
