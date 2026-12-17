@@ -32,11 +32,6 @@ author_profile: true
     <p class="project-meta">Participant &nbsp;|&nbsp; Jul. 2026–Jun. 2027</p>
   </article>
   <article class="project-item">
-    <span class="project-type">State Grid Research Collaboration</span>
-    <h3 class="project-title">Intelligent Risk Management for Distribution Networks Based on Digital Twins</h3>
-    <p class="project-meta">Participant &nbsp;|&nbsp; Jun. 2026–Dec. 2026</p>
-  </article>
-  <article class="project-item">
     <span class="project-type">CCF–Baidu Pinecone Fund</span>
     <h3 class="project-title">Adaptive GPU Memory Optimization for Large Language Model Training</h3>
     <p class="project-meta">Participant &nbsp;|&nbsp; Dec. 2025–Dec. 2026</p>
