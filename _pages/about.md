@@ -211,6 +211,7 @@ My current research focuses on three closely connected directions:
 
 <ul class="academic-service-list">
   <li>IEEE International Symposium on High-Performance Computer Architecture (<strong>HPCA 2027</strong>)</li>
+  <li>IEEE International Symposium on Computer Architecture (<strong>ISCA 2027</strong>)</li>
   <li>International Symposium on Advanced Parallel Processing Technology (<strong>APPT 2026</strong>)</li>
   <li>ChinaSys 2025 &amp; 2026 Winter</li>
 </ul>
